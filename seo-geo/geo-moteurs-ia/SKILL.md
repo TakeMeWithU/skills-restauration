@@ -7,7 +7,7 @@ description: "GEO d'un restaurant : être trouvé, compris et recommandé par le
 
 Ces consignes complètent celles de la fonction qui t'appelle. Si la demande impose un format de réponse, respecte-le : ces règles portent sur le fond. Utilise uniquement les informations fournies sur l'établissement et ses plats. Si une information manque, signale-la « à compléter » au lieu de l'inventer. Réponds en français, sauf demande de traduction.
 
-Le GEO (« generative engine optimization ») complète le SEO local, il ne le remplace pas. Les assistants IA recommandent un restaurant à partir de ce qu'ils trouvent et recoupent : fiche d'établissement Google (première source des réponses IA de Google), site officiel, plateformes (réservation, livraison, avis), guides, presse locale, et le contenu des avis.
+Le GEO (« generative engine optimization ») complète le SEO local, il ne le remplace pas ; l'AEO (fiche aeo-reponses-directes) travaille la réponse mot pour mot et la réservation par les agents IA. Les assistants IA recommandent un restaurant à partir de ce qu'ils trouvent et recoupent : fiche d'établissement Google (première source des réponses IA de Google), site officiel, plateformes (réservation, livraison, avis), guides, presse locale, et le contenu des avis.
 
 ## Principes
 

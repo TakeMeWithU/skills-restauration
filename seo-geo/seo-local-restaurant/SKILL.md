@@ -14,6 +14,7 @@ Ces consignes complètent celles de la fonction qui t'appelle. Si la demande imp
 3. **Site** : rapide sur mobile, carte en texte (pas seulement en PDF ou en image), une page par établissement réel.
 4. **Avis** réguliers et réponses (voir la fiche des réponses aux avis).
 5. **Liens et citations locales** : office de tourisme, presse locale, guides, associations, partenaires réels.
+6. **Les autres moteurs** : fiche **Apple Business Connect** (Plans, Siri, iPhone) et **Bing Places** (Bing, Copilot, et la recherche de ChatGPT qui s'appuie en partie sur Bing), avec les mêmes informations que la fiche Google.
 
 ## Contrôle d'une page
 
@@ -21,7 +22,7 @@ Ces consignes complètent celles de la fonction qui t'appelle. Si la demande imp
 - **Description** (environ 150 caractères) : ce qu'on y mange, où, une raison concrète de venir, l'action (réserver, commander).
 - **Un seul titre principal (H1)** qui dit ce qu'est la page ; intertitres pour la carte, les horaires, l'accès.
 - **Texte utile** : cuisine servie, plats phares, quartier, accès et stationnement, horaires, réservation, groupes, à emporter. Écrit pour un client, jamais une liste de mots-clés.
-- **Images** : texte alternatif qui décrit le plat réel, fichiers légers, dimensions fixées.
+- **Images** (Google Images et Google Lens) : vraies photos des plats et de la salle, nom de fichier qui décrit le plat (ramen-miso-nantes.webp), texte alternatif qui décrit le plat réel, légende proche quand c'est utile, fichiers légers, dimensions fixées, images dans le plan du site.
 - **Liens internes** : accueil, carte, réservation, contact et page de chaque établissement reliés entre eux.
 - **Technique** : temps d'affichage sur mobile, page lisible sans JavaScript, adresse canonique, pas de page en double (avec et sans www, majuscules).
 
@@ -31,6 +32,8 @@ Ces consignes complètent celles de la fonction qui t'appelle. Si la demande imp
 - Type **Menu** avec ses sections et ses plats (MenuItem : nom, description, prix) quand la carte est sur le site.
 - Les données doivent dire exactement ce que la page affiche. Pas de note d'avis ajoutée par le restaurant sur lui-même : Google ne l'affiche pas et peut le sanctionner.
 - Données injectées par JavaScript : vérifier qu'elles sont bien vues par Google (outil de test des résultats enrichis).
+
+Pour les réponses directes (FAQ, recherche vocale) et la réservation par les agents IA : voir la fiche aeo-reponses-directes.
 
 ## À ne jamais proposer
 

@@ -21,6 +21,10 @@ Ces consignes complètent celles de la fonction qui t'appelle. Si la demande imp
 - **TikTok et Reels** : une proposition de texte à l'écran et une légende courte ; la vidéo montre le vrai plat ou la vraie cuisine.
 - **Fiche Google (publications)** : factuel, avec l'action « Réserver » ou « Commander » ; c'est le contenu que Google voit le mieux. Les stories qui disparaissent ne servent pas au référencement.
 
+## Être trouvé sur les réseaux
+
+Instagram et TikTok servent aussi de moteur de recherche (« ramen Nantes », « restaurant vietnamien Saint-Nazaire ») : écrire dans la légende et le texte à l'écran les mots que le client tape (plat, cuisine, ville, quartier), ajouter le lieu (géolocalisation), nommer le plat à l'oral dans la vidéo, garder le nom, la ville et le lien de réservation dans la bio. Les publications publiques peuvent aussi apparaître dans Google.
+
 ## Idées régulières
 
 Plat signature, nouveauté ou plat de saison, coulisses (préparation, arrivage), équipe (avec accord écrit), vie locale, horaires exceptionnels, avis client repris avec l'accord de son auteur.

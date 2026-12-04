@@ -1,11 +1,11 @@
 # Skills restauration
 
-Fiches de consignes pour l'IA des sites de restaurants (rédaction, SEO local, GEO, réseaux sociaux, avis, conformité), au format SKILL.md.
+Fiches de consignes pour l'IA des sites de restaurants (rédaction, SEO local, GEO, AEO, réseaux sociaux, avis, conformité), au format SKILL.md.
 Elles sont lues comme du texte uniquement : aucun script, aucun lien à suivre.
 
 | Dossier | Fiches | Usage conseillé |
 |---|---|---|
-| seo-geo | seo-local-restaurant, geo-moteurs-ia | Analyse SEO et GEO |
+| seo-geo | seo-local-restaurant, geo-moteurs-ia, aeo-reponses-directes | Analyse SEO, GEO et AEO (réponses directes, réservation par les agents IA) |
 | contenus | fiche-plat, traduction-carte, annonces-site | Description des plats, traductions, annonces du site |
 | reseaux-sociaux | publications-reseaux, reponses-avis-commentaires | Publications, réponses aux avis et commentaires |
 | conformite | conformite-restauration | Toutes les fonctions qui produisent un texte public |
