@@ -15,4 +15,4 @@ Ajout dans un site : adresse du dépôt, ou d'un seul dossier (…/tree/main/seo
 
 Droit français vérifié au 9 novembre 2026. Ces fiches ne remplacent pas un avis juridique.
 Certaines parties s'inspirent de coreyhaines31/marketingskills (licence MIT, copyright (c) Corey Haines), réécrites pour le droit français.
-Licence : CC BY 4.0 (voir LICENCE.txt).
+Licence : CC BY 4.0 (texte officiel dans LICENSE, résumé en français dans NOTICE-licence-fr.txt).
